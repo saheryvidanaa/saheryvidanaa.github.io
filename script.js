@@ -2,13 +2,10 @@
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
 // 1. CONEXIÓN CON SUPABASE
-const SUPABASE_URL = "https://goyxhottixzuagqmiecd.supabase.co"
-;
-const SUPABASE_KEY = "sb_publishable_-nPFKvjuqLi5KO2N887u9Q_oscP5W1c"
-;
+const SUPABASE_URL = "https://goyxhottixzuagqmiecd.supabase.co";
+const SUPABASE_KEY = "sb_publishable_-nPFKvjuqLi5KO2N887u9Q_oscP5W1c";
 
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
-
+const supabase = createClient(https://goyxhottixzuagqmiecd.supabase.co, sb_publishable_-nPFKvjuqLi5KO2N887u9Q_oscP5W1c);
 // 2. MENÚ
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".nav");
